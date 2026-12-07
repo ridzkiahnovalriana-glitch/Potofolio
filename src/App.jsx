@@ -22,7 +22,7 @@ export default function App() {
       image: '/assets/project/re-design.png',
       description: 'Aplikasi web sistem manajemen dan pemesanan kuliner lokal UMKM yang dikembangkan secara kolaboratif dengan tim menggunakan React dan Tailwind CSS.',
       tech: ['HTML', 'js', 'CSS'],
-      link: 'https://redesign-mandiri.vercel.app/'
+      link: 'https://mandiri-ridzki.vercel.app/'
     },
     {
       title: 'Warung Gamantha',
