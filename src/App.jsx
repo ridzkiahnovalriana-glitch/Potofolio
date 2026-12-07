@@ -38,7 +38,7 @@ export default function App() {
       image: '/assets/project/SystemSmartParking.png',
       description: 'Sistem manajemen parkir cerdas berbasis web untuk proyek UAS, dikerjakan secara tim bersama rekan kolaborator (Rayival Dede Saputra).',
       tech: ['JavaScript', 'HTML5/CSS3', 'Team Work'],
-      link: 'https://rayival.vercel.app'
+      link: 'https://github.com/ryvlds/TUBES-UAS-KELOMPOK_1'
     },
     {
       title: 'Portal Sistem Pengumpulan Tugas // Sistem Operasi',
